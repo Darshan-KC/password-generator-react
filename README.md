@@ -1,16 +1,70 @@
-# React + Vite
+# Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React 19 project that generates random passwords with options
+for length, numbers, and special characters.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-   Generate random passwords
+-   Choose password length
+-   Include/exclude numbers
+-   Include/exclude special characters
+-   Copy password to clipboard
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-   React 19 (with Vite)
+-   JavaScript (ESNext)
+-   Tailwind CSS (for styling)
 
-## Expanding the ESLint configuration
+## 📂 File Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+    Password-Generator/
+    │── src/
+    │   ├── App.jsx         # Main React component with password generator logic
+    │   ├── index.css       # Styles (Tailwind + custom)
+    │   ├── main.jsx        # Entry point
+    │── package.json        # Dependencies & scripts
+    │── vite.config.js      # Vite configuration
+    │── README.md           # Project documentation
+
+## 📦 Installation & Setup
+
+1.  Clone the repository:
+
+    ``` bash
+    git clone https://github.com/Darshan-KC/password-generator-react.git
+    cd password-generator
+    ```
+
+2.  Install dependencies:
+
+    ``` bash
+    npm install
+    ```
+
+3.  Start development server:
+
+    ``` bash
+    npm run dev
+    ```
+
+4.  Open the app in your browser:
+
+        http://localhost:5173
+
+## 📖 Usage
+
+1.  Select desired password length using the range slider.
+2.  Toggle checkboxes to include numbers and/or special characters.
+3.  Click **Generate Password** button.
+4.  Copy password using the **Copy to Clipboard** button.
+
+
+## 🧑‍💻 Author
+
+Developed by **Darshan KC**
+
+------------------------------------------------------------------------
+
+✨ Feel free to fork and contribute!
